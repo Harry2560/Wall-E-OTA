@@ -2,9 +2,9 @@
   "board": "xiao-sense-tracks",
   "update": true,
   "firmware": {
-    "version": "2.5.7",
-    "url": "https://raw.githubusercontent.com/Harry2560/Wall-E-OTA/main/ota/xiao-8mb/2.5.7/xiaozhi-xiao-tracks.bin"
+    "version": "2.5.8",
+    "url": "https://raw.githubusercontent.com/Harry2560/Wall-E-OTA/main/ota/xiao-8mb/2.5.8/xiaozhi-xiao-tracks.bin"
   },
   "size": 3075888,
-  "sha256": "b2100b15def4ee09bcede9b12c9b22d1be3c70f3d93bc4a86678a643f256122c"
+  "sha256": "1720c8593334f115812fd99b08a95e2aa57ba48c3fb851aec41d619563a3e568"
 }
