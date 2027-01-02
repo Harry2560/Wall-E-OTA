@@ -5,8 +5,8 @@
     "version": "2.4.1",
     "url": "https://raw.githubusercontent.com/Harry2560/Wall-E-OTA/main/ota/xiao-8mb/2.4.1/xiaozhi-xiao-tracks.bin"
   },
-  "size": 1343504,
-  "sha256": "b4ed0b673106074a9e8d6c10644ba86b815f6d8f97c0c58da4ee732c21da318b",
-  "notes": "2.4.1 基础版。联网验证授权后安装签名完整版。保留双分区和设备凭据，更新过程中请勿断电。",
-  "release_notes": "https://harry2560.github.io/wall-e-ai-installer/?v=2.4.1#updates"
+  "size": 1347984,
+  "sha256": "d689389edeb9a229e3dc38367465c695da1d733ed45ea563ba5040d6536a3c5e",
+  "notes": "2.4.1 · 放行后下载签名完整版。保留双分区、设备授权和原有功能，升级期间请保持供电。",
+  "release_notes": "https://github.com/Harry2560/Wall-E-OTA/blob/main/CHANGELOG.md"
 }
